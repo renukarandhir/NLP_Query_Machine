@@ -6,6 +6,22 @@ This project is built as part of the **AI Engineering Assignment** and meets all
 
 ---
 
+---
+
+## 🧾 License
+
+This project is released under the **MIT License**.
+
+---
+
+## 👨‍💻 Author
+
+**Renuka Randhir**  
+[GitHub Profile](https://github.com/renukarandhir)  
+📧 renukarandhir@example.com
+
+---
+
 ## 🚀 Features
 
 ✅ **Dynamic Schema Discovery**
@@ -87,14 +103,3 @@ npm start
 
 ---
 
-## 🧾 License
-
-This project is released under the **MIT License**.
-
----
-
-## 👨‍💻 Author
-
-**Renuka Randhir**  
-[GitHub Profile](https://github.com/renukarandhir)  
-📧 randhirrenuka4@gmail.com
